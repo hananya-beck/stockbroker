@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:31:11.340226+00:00",
+  "generated_at": "2026-12-08T16:05:43.587654+00:00",
   "funds": [
     {
       "id": "1168723",
@@ -22,7 +22,7 @@
         "last_price": 2000.0,
         "last_date": "04/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.2085
     },
     {
@@ -46,7 +46,7 @@
         "last_price": 312.48,
         "last_date": "04/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.1994
     },
     {
@@ -70,7 +70,7 @@
         "last_price": 455.01,
         "last_date": "04/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.1919
     },
     {
@@ -94,7 +94,7 @@
         "last_price": 226.82,
         "last_date": "04/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.1641
     },
     {
@@ -118,7 +118,7 @@
         "last_price": 503600.0,
         "last_date": "07/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.1157
     },
     {
@@ -142,7 +142,7 @@
         "last_price": 109.97,
         "last_date": "04/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.0742
     },
     {
@@ -166,7 +166,7 @@
         "last_price": 83.66,
         "last_date": "04/12/2026"
       },
-      "stale": false,
+      "stale": true,
       "suggested_weight": 0.0462
     }
   ]
